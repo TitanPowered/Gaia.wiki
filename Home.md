@@ -1,5 +1,7 @@
 Gaia is a lightweight arena management mod/plugin for Minecraft servers.
 
+If you are new to Gaia then check the [[Getting Started]] page.
+
 ### Main Features
 - Define arena regions
 - Revert arenas to their original state with no performance loss
