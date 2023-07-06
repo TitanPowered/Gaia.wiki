@@ -1,0 +1,9 @@
+- [Home](Home)
+- [Getting Started](Getting-Started)
+- [Commands & Permissions](Commands)
+- [Localization](Localization)
+- [WorldEdit](WorldEdit)
+- Platforms
+  - [Fabric](Fabric)
+  - [Paper](Paper)
+- [Developer API](Developer-API)
