@@ -4,7 +4,7 @@ Gaia currently has one base command:
 
 | Base Command | Aliases                  | Description         |
 |--------------|--------------------------|---------------------|
-| `gaia`       | `gaia, g, arena, arenas` | [[Getting Started]] |
+| `gaia`       | `gaia, g, arena, arenas` | The base command    |
 
 Command argument syntax: `<required argument> [optional argument]`
 
@@ -19,7 +19,6 @@ Command argument syntax: `<required argument> [optional argument]`
 | Command                          | Permission                 | Description                                            |
 |----------------------------------|----------------------------|--------------------------------------------------------|
 | `/gaia help [query]`             | `gaia.command.help`        | View info about Gaia commands                          |
-| `/gaia reload`                   | `gaia.command.reload`      | Reload the plugin (only affects loaded localizations)  |
 | `/gaia list [page]`              | `gaia.command.list`        | List all Gaia arenas                                   |
 | `/gaia info [arena]`             | `gaia.command.info`        | View info about the specified arena                    |
 | `/gaia remove [arena]`           | `gaia.command.remove`      | Remove the specified arena                             |
