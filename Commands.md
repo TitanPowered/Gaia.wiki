@@ -23,7 +23,7 @@ Command argument syntax: `<required argument> [optional argument]`
 | `/gaia list [page]`              | `gaia.command.list`        | List all Gaia arenas                                   |
 | `/gaia info [arena]`             | `gaia.command.info`        | View info about the specified arena                    |
 | `/gaia remove [arena]`           | `gaia.command.remove`      | Remove the specified arena                             |
-| `/gaia revert [arena]`           | `gaia.command.revert`      | Revert the specified arena                             |
+| `/gaia revert [arena] [target]`  | `gaia.command.revert`      | Revert the specified arena                             |
 | `/gaia cancel [arena]`           | `gaia.command.cancel`      | Cancel reverting the specified arena                   |
 | `/gaia create <name>`            | `gaia.command.create`      | Create a new arena with the specified name             |
 | `/gaia addpoint`                 | `gaia.command.point`       | Add a new point to the arena you are currently in      |
@@ -34,5 +34,6 @@ Notes:
 - If no arena is specified, Gaia will attempt to select the one the player is currently standing in.
 - If no point is specified, Gaia will pick a random point from the ones available in the specified arena.
 - All commands except `/gaia version` default to OP only.
-- On Paper servers the `gaia.admin` permission node will grant access to all gaia admin commands.
+- The target argument in `/gaia revert` allows a privileged user such as console to revert an arena but send cmd feedback to the specified user instead
 - `gaia.command.bypass` can be used to bypass any arena revert cooldowns.
+- On Paper servers the `gaia.admin` permission node will grant access to all gaia admin commands.
