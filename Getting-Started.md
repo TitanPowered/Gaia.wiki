@@ -1,3 +1,5 @@
+Check [[Commands]] for a list of all available actions.
+
 ## Creating an Arena
 1. Select a region with a wooden axe or WorldEdit 
 1. Type and execute `/gaia create <name>`
