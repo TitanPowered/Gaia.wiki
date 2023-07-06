@@ -18,7 +18,7 @@ Command argument syntax: `<required argument> [optional argument]`
 
 | Command                          | Permission                 | Description                                            |
 |----------------------------------|----------------------------|--------------------------------------------------------|
-| `/gaia help`                     | `gaia.command.help`        | View list of Gaia commands                             |
+| `/gaia help [query]`             | `gaia.command.help`        | View info about Gaia commands                          |
 | `/gaia reload`                   | `gaia.command.reload`      | Reload the plugin (only affects loaded localizations)  |
 | `/gaia list [page]`              | `gaia.command.list`        | List all Gaia arenas                                   |
 | `/gaia info [arena]`             | `gaia.command.info`        | View info about the specified arena                    |
