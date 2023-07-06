@@ -1,8 +1,9 @@
+## Starlight support
+
+If supported and enabled in `gaia.conf`, Gaia will utilize the Starlight lighting engine in Paper to relight arenas/chunks after reverting as a second pass.
+
 ## Version Compatibility
 | Gaia                   | Paper           |
 |:-----------------------|-----------------|
-| 1.8.2                  | 1.18.2 - 1.20.1 |
-
-WorldEdit is **optional** for versions >= 2.0.0.
-
-Versions <=1.8.2 had WorldEdit as a **required** dependency.
+| 2.0.0                  | 1.19.4          |
+| 1.8.2 (Legacy)         | 1.18.2 - 1.20.1 |
