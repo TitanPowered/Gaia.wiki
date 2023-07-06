@@ -43,10 +43,3 @@ if (provider != null) {
   // Do stuff with it
 }
 ```
-
-### All platforms
-
-An instance of Game can also be obtained from the GaiaProvider class.
-```java
-Gaia gaiaApi = GaiaProvider.get(); // Throws IllegalStateException if Gaia isn't loaded
-```
