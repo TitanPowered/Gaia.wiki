@@ -8,6 +8,6 @@ plugins/config
 │   ├── arenas
 │   │   └── ...
 │   └── translations
-│       └── messages_fr.properties
+│       └── fr.properties
 │── <other plugins/mods>
 ```
