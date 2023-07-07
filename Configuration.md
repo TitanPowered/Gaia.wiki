@@ -26,7 +26,7 @@ A non-positive value means Gaia will be able to utilize half the available threa
 `concurrent-chunks`:
 You might want to tweak this value depending on your server's CPU.
 
-`sections-per-tick`
+`sections-per-tick`:
 You might want to increase this value if you have an arena in a super tall world. each section is 16 blocks high.
 
 `cooldown`:
