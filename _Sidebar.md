@@ -1,6 +1,7 @@
 - [Home](Home)
 - [Getting Started](Getting-Started)
 - [Commands & Permissions](Commands)
+- [Configuration](Configuration)
 - [Localization](Localization)
 - [WorldEdit](WorldEdit)
 - Platforms
