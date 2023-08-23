@@ -14,7 +14,7 @@ It's recommended you use an SSD to ensure disk IO is not a bottleneck.
 ## Reverting an Arena
 Use `/gaia revert` to revert the arena you are currently standing in.
 
-You can also specify a specific arena by providing its name `/gaia revert [name]`
+You can also specify an arena to revert by providing its name `/gaia revert [name]`
 
 #### A couple notes
 When reverting an arena, Gaia verifies the file integrity for each individual saved sub-region.
