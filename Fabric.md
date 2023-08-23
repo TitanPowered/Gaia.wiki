@@ -3,3 +3,4 @@ The Fabric version of Gaia is a serverside only mod and doesn't require any mods
 ## Version Compatibility
 | Gaia                   | Fabric/MC      |
 |:-----------------------|----------------|
+| 2.0.0                  | 1.20.1         |
