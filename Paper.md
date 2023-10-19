@@ -5,5 +5,6 @@ If supported and enabled in `gaia.conf`, Gaia will utilize the Starlight lightin
 ## Version Compatibility
 | Gaia                   | Paper           |
 |:-----------------------|-----------------|
+| 2.0.1                  | 1.20.2          |
 | 2.0.0                  | 1.20.1          |
 | 1.8.2 (Legacy)         | 1.18.2 - 1.20.1 |
