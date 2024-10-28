@@ -26,7 +26,7 @@ repositories {
 }
 
 dependencies {
-    implementation("me.moros:gaia-api:2.0.0-SNAPSHOT")
+    compileOnly("me.moros:gaia-api:2.0.0-SNAPSHOT")
 }
 ```
 
