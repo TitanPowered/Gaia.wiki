@@ -7,7 +7,7 @@ The API artifact is published to the Sonatype snapshots maven repository:
   <repositories>
     <repository>
         <id>sonatype-oss-snapshots</id>
-        <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
+        <url>https://central.sonatype.com/repository/maven-snapshots/</url>
     </repository>
   </repositories>
 
@@ -22,7 +22,7 @@ The API artifact is published to the Sonatype snapshots maven repository:
 #### Gradle (Kotlin)
 ```kotlin
 repositories {
-    maven("https://oss.sonatype.org/content/repositories/snapshots/")
+    maven("https://central.sonatype.com/repository/maven-snapshots/")
 }
 
 dependencies {
